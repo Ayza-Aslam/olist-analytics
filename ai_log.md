@@ -1,3 +1,10 @@
 # AI Log
-- 9 Dec 2026: Created GitHub repo and project structure. Used Claude for the project plan and setup steps.
-- 9 Dec 2026: Loaded 9 Olist CSVs into Bronze (Lakehouse, dbo) with Dataflow Gen2. Used Claude for step-by-step guidance and troubleshooting.
+
+I used Claude Anthropic as an AI assistant for this project.
+
+- Guidance: help with Fabric, Power BI, DAX Studio and Git.
+- Code: drafts of the PySpark cleaning and star-schema code, the analysis code and the DAX measures.
+- Writing: drafts of the decision memo, the slide text, the deck and the viva practice questions.
+- Explanations: help understanding the statistics (Mann-Whitney U, effect size) and the model design.
+
+I ran the code and checked the results in Fabric, Power BI and DAX Studio myself.
